@@ -3,7 +3,8 @@
 > Log 还原 + 3D LUT 批量调色工具｜Log restoration and batch 3D LUT grading
 
 [![GitHub](https://img.shields.io/badge/GitHub-aw1596%2FLUT--Studio-181717?logo=github&style=flat-square)](https://github.com/aw1596/LUT-Studio)
-![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-blue?style=flat-square)](LICENSE)
+[![Commercial](https://img.shields.io/badge/commercial-license%20available-orange?style=flat-square)](COMMERCIAL.md)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&style=flat-square)](https://www.python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&style=flat-square)](https://fastapi.tiangolo.com)
 [![FFmpeg](https://img.shields.io/badge/FFmpeg-required-007808?style=flat-square)](https://ffmpeg.org)
@@ -299,9 +300,16 @@ python main.py
 - 10bit 素材建议保持 10bit 输出（HEVC），避免色深损失
 - 局部调色时把羽化调大一些，过渡更自然；蒙版外的画面完全不受影响
 
-### 许可与致谢
+### 许可
 
-MIT License
+本项目采用 **双许可** 模式：
+
+- **开源版**：[GNU AGPL-3.0](LICENSE)。可自由使用、修改、分发，但须遵守 AGPL-3.0：分发衍生作品或以网络服务形式提供时，需公开对应源码。
+- **商业版**：如需在闭源产品中使用、作为商业服务运营且不愿公开修改，需购买商业授权，详见 [COMMERCIAL.md](COMMERCIAL.md)。
+
+Copyright © 2026 aw · LUT Studio。历史版本曾以 MIT 协议发布，该授权对已发布的旧版本不可撤销。
+
+### 致谢
 
 - Log 还原覆盖：DJI（Pocket 3 / 4 / 4P）、Apple、ViVO、O-Log、小米 Mi Log
 - 视频处理：[FFmpeg](https://ffmpeg.org)
@@ -591,9 +599,16 @@ On first run the official DJI D-Log-M → Rec.709 LUT is downloaded into `luts/r
 - Keep 10bit footage at 10bit (HEVC) output to avoid losing color depth
 - For local grading, raise the feather a little for a smoother falloff
 
-### License & credits
+### License
 
-MIT License
+This project is **dual-licensed**:
+
+- **Open source**: [GNU AGPL-3.0](LICENSE). You may use, modify, and distribute it under the AGPL-3.0 terms, including making the source of modified versions available when distributed or offered as a network service.
+- **Commercial**: A commercial license is required for use in closed-source products or commercial services without disclosing your modifications. See [COMMERCIAL.md](COMMERCIAL.md).
+
+Copyright © 2026 aw · LUT Studio. Earlier releases were published under the MIT License, which remains irrevocable for those releases.
+
+### Credits
 
 - Log restoration: DJI (Pocket 3 / 4 / 4P), Apple, ViVO, O-Log, Xiaomi Mi Log
 - Video processing: [FFmpeg](https://ffmpeg.org)
