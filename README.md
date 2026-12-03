@@ -307,7 +307,7 @@ python main.py
 - **开源版**：[GNU AGPL-3.0](LICENSE)。可自由使用、修改、分发，但须遵守 AGPL-3.0：分发衍生作品或以网络服务形式提供时，需公开对应源码。
 - **商业版**：如需在闭源产品中使用、作为商业服务运营且不愿公开修改，需购买商业授权，详见 [COMMERCIAL.md](COMMERCIAL.md)。
 
-Copyright © 2026 aw · LUT Studio。历史版本曾以 MIT 协议发布，该授权对已发布的旧版本不可撤销。
+Copyright © 2026 aw · LUT Studio。
 
 ### 致谢
 
@@ -606,7 +606,7 @@ This project is **dual-licensed**:
 - **Open source**: [GNU AGPL-3.0](LICENSE). You may use, modify, and distribute it under the AGPL-3.0 terms, including making the source of modified versions available when distributed or offered as a network service.
 - **Commercial**: A commercial license is required for use in closed-source products or commercial services without disclosing your modifications. See [COMMERCIAL.md](COMMERCIAL.md).
 
-Copyright © 2026 aw · LUT Studio. Earlier releases were published under the MIT License, which remains irrevocable for those releases.
+Copyright © 2026 aw · LUT Studio.
 
 ### Credits
 
