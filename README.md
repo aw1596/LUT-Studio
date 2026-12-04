@@ -1,8 +1,5 @@
 # LUT Studio
 
-LUT Studio 把 Log 视频还原为 Rec.709，并对普通视频做 **3D LUT 批量调色 + 一级调色 + 蒙版局部调色**。它提供一个桌面端风格的网页界面（深色主题、预览台、素材胶片条、导出队列）和一套命令行入口，内置 54 个 LUT（Log 还原、Log 直转风格化、Rec.709 风格 LUT），支持 DJI、Apple、ViVO、O-Log 与小米 Mi Log 还原。
-> Log 还原 + 3D LUT 批量调色工具｜Log restoration and batch 3D LUT grading
-
 [![GitHub](https://img.shields.io/badge/GitHub-aw1596%2FLUT--Studio-181717?logo=github&style=flat-square)](https://github.com/aw1596/LUT-Studio)
 [![License](https://img.shields.io/badge/license-AGPL--3.0-blue?style=flat-square)](LICENSE)
 [![Commercial](https://img.shields.io/badge/commercial-license%20available-orange?style=flat-square)](COMMERCIAL.md)
